@@ -139,7 +139,7 @@ cp -r smart-illustrator/styles ~/.claude/skills/smart-illustrator/
 article.md                    # 原文
 article-image.md              # 带配图的文章（核心输出）
 article-cover.png             # 封面图（16:9）
-article-image-01.png          # 正文配图（3:4）
+article-image-01.png          # 正文配图（16:9）
 article-image-02.png
 article-image-03.png
 ```
@@ -626,7 +626,7 @@ Skill 根据内容自动选择最佳渲染引擎，三级优先级：
 
 ### 正文配图：浅色风格
 
-- 3:4 竖版格式
+- 16:9 横版（或 3:2）；避免 3:4
 - 浅灰白背景 `#F8F9FA`
 - 扁平几何 + 细线勾边
 - 详见 `styles/style-light.md`
@@ -727,7 +727,7 @@ mmdc -i input.mmd -o output.png -s 3 -w 1600 -b white
 |------|-----|------|
 | 模型 | `gemini-3-pro-image-preview` | 最适合配图 |
 | 分辨率 | 2K (2816×1536) | 通过 `imageConfig.imageSize` 设置高分辨率 |
-| 正文配图比例 | 3:4 竖版 | 适合嵌入文章 |
+| 正文配图比例 | 16:9 / 3:2 | 适合嵌入文章 |
 | 封面图比例 | 16:9 横版 | 平台就绪格式 |
 | 封面图文字 | **无** | 纯视觉，标题由平台显示 |
 
@@ -744,7 +744,7 @@ mmdc -i input.mmd -o output.png -s 3 -w 1600 -b white
 
 | 文件 | 用途 | 比例 |
 |------|------|------|
-| `styles/style-light.md` | 正文配图（默认） | 3:4 竖版 |
+| `styles/style-light.md` | 正文配图（默认） | 16:9 / 3:2 |
 | `styles/style-dark.md` | 封面图 | 16:9 横版 |
 | `styles/style-minimal.md` | 技术文档 | 3:4 竖版 |
 | `styles/brand-colors.md` | 色板参考 | - |

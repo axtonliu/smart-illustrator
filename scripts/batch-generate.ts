@@ -220,7 +220,7 @@ Config File Format (Unified - same JSON as web version):
       "do_not_merge": true
     },
     "fallback": "如果无法一次生成全部图片...",
-    "style": "完整的 style prompt（从 styles/style-light.md 复制）...",
+    "style": "完整的 style prompt（从当前风格的 styles/style-{name}.md 复制，默认 style-light.md）...",
     "pictures": [
       { "id": 1, "topic": "封面", "content": "Agent Skills 完全指南\\n\\n第1节：..." },
       { "id": 2, "topic": "核心概念", "content": "Skills 是什么..." }

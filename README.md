@@ -136,7 +136,7 @@ cp -r smart-illustrator/styles ~/.claude/skills/smart-illustrator/
 article.md                    # Original
 article-image.md              # Article with illustrations (main output)
 article-cover.png             # Cover image (16:9)
-article-image-01.png          # Content illustration (3:4)
+article-image-01.png          # Content illustration (16:9)
 article-image-02.png
 article-image-03.png
 ```
@@ -503,7 +503,7 @@ The skill automatically selects the best rendering engine based on content, with
 
 ### Content Illustrations: Light Style
 
-- 3:4 portrait format
+- 16:9 landscape (or 3:2); avoid 3:4
 - Light gray background `#F8F9FA`
 - Flat geometric + thin lines
 - See `styles/style-light.md`
@@ -630,7 +630,7 @@ This skill follows the style guidelines from [mermaid-visualizer](https://github
 |-----------|-------|-------------|
 | Model | `gemini-3-pro-image-preview` | Best for illustrations |
 | Resolution | 2K (2816×1536) | High-res output via `imageConfig.imageSize` |
-| Content Aspect | 3:4 portrait | Optimized for article embedding |
+| Content Aspect | 16:9 / 3:2 | Optimized for article embedding |
 | Cover Aspect | 16:9 landscape | Platform-ready cover format |
 | Cover Text | **None** | Clean visual, title shown by platform |
 
@@ -647,7 +647,7 @@ This skill follows the style guidelines from [mermaid-visualizer](https://github
 
 | File | Purpose | Aspect |
 |------|---------|--------|
-| `styles/style-light.md` | Content illustrations (default) | 3:4 portrait |
+| `styles/style-light.md` | Content illustrations (default) | 16:9 / 3:2 |
 | `styles/style-dark.md` | Cover images | 16:9 landscape |
 | `styles/style-minimal.md` | Technical docs | 3:4 portrait |
 | `styles/style-cover.md` | YouTube/social covers | Platform-specific |

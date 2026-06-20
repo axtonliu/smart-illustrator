@@ -9,6 +9,12 @@ import { homedir } from 'os';
 
 export interface Config {
   style?: string;
+  /**
+   * Default style name used when `--style` is not explicitly passed.
+   * Lets users default to a private style (resolved via the user-level
+   * style overlay in ~/.smart-illustrator/styles/) without touching the repo.
+   */
+  defaultStyle?: string;
   references?: string[];
   watermark?: string;
 }
@@ -126,9 +132,12 @@ export function mergeConfig(
 ): Config {
   const merged: Config = { ...loadedConfig };
 
-  // CLI args override config file
+  // Resolve effective style: explicit CLI --style wins; otherwise fall back to
+  // config defaultStyle, then to whatever style was already set.
   if (cliArgs.style !== undefined) {
     merged.style = cliArgs.style;
+  } else if (merged.style === undefined && loadedConfig.defaultStyle !== undefined) {
+    merged.style = loadedConfig.defaultStyle;
   }
 
   if (cliArgs.references !== undefined && cliArgs.references.length > 0) {

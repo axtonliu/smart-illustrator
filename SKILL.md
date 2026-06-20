@@ -28,6 +28,11 @@ description: 智能配图与 PPT 信息图生成器。支持三种模式：(1) �
 | `--style dark` | `styles/style-dark.md` |
 | `--style bento` | `styles/style-bento.md` |
 
+**用户级私有 style overlay（先查后退）**：读取 `style-{name}.md` 时，**先**检查用户级覆盖目录
+`~/.smart-illustrator/styles/style-{name}.md`，存在则用它；不存在再回退到 repo 的 `styles/style-{name}.md`。
+同理，`brand-colors.md` 若存在 `~/.smart-illustrator/styles/brand-colors-*.md` 覆盖片段，作为色板补充优先采用。
+这让用户可以在不修改本 repo 的前提下，用自己的私有品牌风格覆盖默认风格。repo 内只保留中性默认风格。
+
 **禁止自己编写 System Prompt。**
 
 ❌ 错误：`"你是一个专业的信息图设计师..."`（自己编的）
@@ -123,8 +128,12 @@ description: 智能配图与 PPT 信息图生成器。支持三种模式：(1) �
 | 用户级 | `~/.smart-illustrator/config.json` |
 
 ```json
-{ "references": ["./refs/style-ref-01.png"] }
+{ "references": ["./refs/style-ref-01.png"], "defaultStyle": "light" }
 ```
+
+**`defaultStyle`**：覆盖 `--style` 的默认值。未显式传 `--style` 时，使用 config 中的 `defaultStyle`
+（再退到内置默认 `light`）。配合用户级私有 style overlay（见规则 2），用户可在本地默认走自己的私有风格，
+而 repo 公开默认保持中性。
 
 ---
 
