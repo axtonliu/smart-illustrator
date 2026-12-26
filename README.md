@@ -525,7 +525,6 @@ Add your own style by creating `styles/style-{name}.md` and use it with `--style
 ```
 smart-illustrator/
 ├── SKILL.md                  # Skill definition (Claude Code entry)
-├── CLAUDE.md                 # Project rules (style sync, JSON format)
 ├── README.md
 ├── README.zh-CN.md           # Chinese documentation
 ├── LICENSE

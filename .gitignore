@@ -20,15 +20,8 @@ Thumbs.db
 # Test outputs (optional - comment out if you want to commit examples)
 test-output/
 
-# Sensitive/private files
-references/文章自动配图工具.md
-
-# Internal development documents (kept locally, not for public repo)
+# Local notes
 CLAUDE.md
-DEVELOPMENT.md
-PROGRESS.md
-TEST-PLAN.md
-DESIGN-*.md
 
 # Logs
 *.log

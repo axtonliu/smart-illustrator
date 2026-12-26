@@ -648,7 +648,6 @@ Skill 根据内容自动选择最佳渲染引擎，三级优先级：
 ```
 smart-illustrator/
 ├── SKILL.md                  # Skill 定义（Claude Code 入口）
-├── CLAUDE.md                 # 项目规则（风格同步、JSON 格式）
 ├── README.md                 # 英文文档
 ├── README.zh-CN.md           # 中文文档
 ├── LICENSE
