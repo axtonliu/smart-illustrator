@@ -15,8 +15,8 @@
  *   GEMINI_API_KEY - Fallback: direct Gemini API key
  *
  * Models:
- *   google/gemini-3-pro-image-preview (default for OpenRouter)
- *   gemini-3-pro-image-preview (default for direct Gemini)
+ *   google/gemini-3-pro-image (default for OpenRouter)
+ *   gemini-3-pro-image (default for direct Gemini)
  */
 
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
@@ -35,8 +35,8 @@ const OPENROUTER_API_BASE = 'https://openrouter.ai/api/v1';
 const GEMINI_API_BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
 
 // Default models
-const DEFAULT_OPENROUTER_MODEL = 'google/gemini-3-pro-image-preview';
-const DEFAULT_GEMINI_MODEL = 'gemini-3-pro-image-preview';
+const DEFAULT_OPENROUTER_MODEL = 'google/gemini-3-pro-image';
+const DEFAULT_GEMINI_MODEL = 'gemini-3-pro-image';
 
 // Supported aspect ratios for Gemini 3 Pro Image
 type AspectRatio = '1:1' | '2:3' | '3:2' | '3:4' | '4:3' | '4:5' | '5:4' | '9:16' | '16:9' | '21:9';
@@ -385,8 +385,8 @@ Environment Variables (in order of priority):
   GEMINI_API_KEY            Direct Gemini API key (fallback)
 
 Models:
-  OpenRouter: google/gemini-3-pro-image-preview (default)
-  Gemini:     gemini-3-pro-image-preview (default)
+  OpenRouter: google/gemini-3-pro-image (default)
+  Gemini:     gemini-3-pro-image (default)
 
 Examples:
   # Using OpenRouter (default)

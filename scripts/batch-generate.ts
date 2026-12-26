@@ -195,7 +195,7 @@ Usage:
 Options:
   -c, --config <path>       JSON config file (unified format, same as web version)
   -o, --output-dir <path>   Output directory (default: ./illustrations)
-  -m, --model <model>       Model to use (default: gemini-3-pro-image-preview)
+  -m, --model <model>       Model to use (default: gemini-3-pro-image)
   -d, --delay <ms>          Delay between requests in ms (default: 2000)
   -p, --prefix <text>       Filename prefix (default: from config filename)
   -r, --regenerate <ids>    Regenerate specific images (e.g., "3" or "3,5,7")
@@ -238,7 +238,7 @@ async function main() {
 
   let configPath: string | null = null;
   let outputDir = './illustrations';
-  let model = 'gemini-3-pro-image-preview';
+  let model = 'gemini-3-pro-image';
   let delay = 2000;
   let prefix: string | null = null;
   let forceRegenerate = false;

@@ -164,7 +164,7 @@ npx -y bun ~/.claude/skills/smart-illustrator/scripts/generate-image.ts \
 | `-p, --prompt` | Image description text |
 | `-f, --prompt-file` | Read prompt from file |
 | `-o, --output` | Output path (default: generated.png) |
-| `-m, --model` | Model (default: gemini-3-pro-image-preview) |
+| `-m, --model` | Model (default: gemini-3-pro-image) |
 
 #### batch-generate.ts (Batch Generation)
 
@@ -181,7 +181,7 @@ npx -y bun ~/.claude/skills/smart-illustrator/scripts/batch-generate.ts \
 |--------|-------------|
 | `-c, --config` | JSON config file (required) |
 | `-o, --output-dir` | Output directory (default: ./illustrations) |
-| `-m, --model` | Model (default: gemini-3-pro-image-preview) |
+| `-m, --model` | Model (default: gemini-3-pro-image) |
 | `-d, --delay` | Delay between requests in ms (default: 2000) |
 | `-p, --prefix` | Filename prefix (default: from config filename) |
 | `-r, --regenerate` | Regenerate specific images (e.g., "3" or "3,5,7") |
@@ -628,7 +628,7 @@ This skill follows the style guidelines from [mermaid-visualizer](https://github
 
 | Parameter | Value | Description |
 |-----------|-------|-------------|
-| Model | `gemini-3-pro-image-preview` | Best for illustrations |
+| Model | `gemini-3-pro-image` | Best for illustrations |
 | Resolution | 2K (2816×1536) | High-res output via `imageConfig.imageSize` |
 | Content Aspect | 16:9 / 3:2 | Optimized for article embedding |
 | Cover Aspect | 16:9 landscape | Platform-ready cover format |
@@ -659,7 +659,7 @@ When using Gemini API for auto-generation:
 
 | Model | Price | Quality |
 |-------|-------|---------|
-| `gemini-3-pro-image-preview` | $0.134/image ≈ ¥1/image | 2K (default) |
+| `gemini-3-pro-image` | $0.134/image ≈ ¥1/image | 2K (default) |
 
 Get API Key: https://aistudio.google.com/apikey
 

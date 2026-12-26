@@ -167,7 +167,7 @@ npx -y bun ~/.claude/skills/smart-illustrator/scripts/generate-image.ts \
 | `-p, --prompt` | 图片描述文本 |
 | `-f, --prompt-file` | 从文件读取 prompt |
 | `-o, --output` | 输出路径（默认：generated.png） |
-| `-m, --model` | 模型（默认：gemini-3-pro-image-preview） |
+| `-m, --model` | 模型（默认：gemini-3-pro-image） |
 | `-r, --ref` | 参考图路径（可多次使用，最多 3 张） |
 | `--ref-weight` | 参考图权重（0.0-1.0，暂未实现） |
 | `-c, --candidates` | 生成候选图数量（最多 4 张） |
@@ -189,7 +189,7 @@ npx -y bun ~/.claude/skills/smart-illustrator/scripts/batch-generate.ts \
 |------|------|
 | `-c, --config` | JSON 配置文件（必需） |
 | `-o, --output-dir` | 输出目录（默认：./illustrations） |
-| `-m, --model` | 模型（默认：gemini-3-pro-image-preview） |
+| `-m, --model` | 模型（默认：gemini-3-pro-image） |
 | `-d, --delay` | 请求间隔毫秒数（默认：2000） |
 | `-p, --prefix` | 文件名前缀（默认：从配置文件名提取） |
 | `-r, --regenerate` | 重新生成指定图片（如 "3" 或 "3,5,7"） |
@@ -725,7 +725,7 @@ mmdc -i input.mmd -o output.png -s 3 -w 1600 -b white
 
 | 参数 | 值 | 说明 |
 |------|-----|------|
-| 模型 | `gemini-3-pro-image-preview` | 最适合配图 |
+| 模型 | `gemini-3-pro-image` | 最适合配图 |
 | 分辨率 | 2K (2816×1536) | 通过 `imageConfig.imageSize` 设置高分辨率 |
 | 正文配图比例 | 16:9 / 3:2 | 适合嵌入文章 |
 | 封面图比例 | 16:9 横版 | 平台就绪格式 |
@@ -755,7 +755,7 @@ mmdc -i input.mmd -o output.png -s 3 -w 1600 -b white
 
 | 模型 | 价格 | 质量 |
 |------|------|------|
-| `gemini-3-pro-image-preview` | $0.134/张 ≈ ¥1/张 | 2K（默认） |
+| `gemini-3-pro-image` | $0.134/张 ≈ ¥1/张 | 2K（默认） |
 
 获取 API Key：https://aistudio.google.com/apikey
 
